@@ -1,0 +1,108 @@
+@media (max-width: 767px) {
+  nav .logo {
+    margin: 0 auto;
+  }
+  nav .menu {
+    display: none;
+  }
+  .hero .container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero .heroInfo span {
+    font-size: 15px;
+  }
+  .hero .heroInfo h1 {
+    font-size: 44px;
+  }
+  .hero .container img {
+    width: 70%;
+  }
+  .hero .heroInfo button {
+    margin: 0 auto;
+  }
+  .productSection .container {
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    gap: 30px;
+  }
+  .productSection .productInfo button {
+    margin: 0 auto;
+  }
+  .productSection .card {
+    flex-wrap: wrap;
+  }
+  /* ----------- */
+  .aboutSection .container {
+    flex-direction: column-reverse;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+  }
+  .aboutSection .container img {
+    width: 80%;
+  }
+  .aboutSection h2 {
+    font-size: 28px;
+  }
+  .aboutSection p {
+    font-size: 15px;
+  }
+  /* ---------- */
+  .stepsSection .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .stepsSection .stepsInfo h2 {
+    font-size: 28px;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 40px;
+  }
+  .stepsSection .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .stepsSection .box:nth-child(2) {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 0;
+    flex-direction: column;
+  }
+  .stepsSection .box p{
+    margin-top: 20px;
+  }
+  /* --------- */
+  .testimonalSection .container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 50px;
+  }
+  .testimonalSection .text h2{
+    font-size: 28px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+  }.testimonalSection img{
+    width: 80%;
+  }
+  /* --------- */
+  footer .row{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 50px;
+  }
+  footer form{
+    margin: 0 auto;
+  }
+  .testimonalSection .text h2{
+    font-size: 28px;
+  }
+
+}

@@ -1,0 +1,422 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --Poppins: "Poppins", sans-serif;
+  --Pacifico: "Pacifico", cursive;
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+nav {
+  background-color: #2b1712;
+  padding: 20px;
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .menu {
+  display: flex;
+  gap: 60px;
+}
+nav .menu a {
+  font-family: var(--Pacifico);
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 120%;
+  color: #ffffff;
+  transition: all 0.3s ease-in-out;
+}
+nav .menu a:hover {
+  color: #ddb66f;
+}
+header hr {
+  border: 1px dashed #847571;
+}
+/* hero */
+.hero {
+  background-color: #2b1712;
+  padding: 40px 0 150px 0;
+}
+.hero .container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.hero .heroInfo span {
+  font-family: var(--Poppins);
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #ddb66f;
+}
+.hero .heroInfo h1 {
+  font-family: var(--Pacifico);
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 120%;
+  color: #ffffff;
+  margin: 15px 0 35px 0;
+}
+.hero .heroInfo h1 img {
+  width: 70px;
+}
+.hero .heroInfo p {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+.hero .heroInfo button {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #2e2624;
+  padding: 15px 25px;
+  border-radius: 64px;
+  display: flex;
+  gap: 10px;
+  border: none;
+  background-color: #ddb66f;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.hero .heroInfo button i {
+  animation: animate1 2s infinite linear;
+}
+.hero .heroInfo button:hover {
+  background-color: #ddb76fa2;
+  transform: scale(0.98);
+}
+.hero .heroInfo button:hover i {
+  animation: none;
+}
+
+@keyframes animate1 {
+  0% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(3px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+/* productSection */
+.productSection {
+  background-color: #492d26;
+  padding: 60px 0 180px 0;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  margin-top: -100px;
+}
+.productSection .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.productSection .productInfo button {
+  font-family: var(--Poppins);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #ffffff;
+  background-color: #2b1712;
+  padding: 15px 25px;
+  border-radius: 64px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.productSection .productInfo button:hover {
+  background-color: #2b1712c7;
+  transform: scale(0.98);
+}
+.productSection .productInfo p {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #ffffff;
+  margin-top: 30px;
+}
+.productSection .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  gap: 40px;
+}
+.productSection .card h4 {
+  font-family: var(--Pacifico);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 120%;
+  color: #ffffff;
+}
+/* aboutSection */
+.aboutSection {
+  background-color: white;
+  padding: 60px 0 160px 0;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  margin-top: -100px;
+}
+.aboutSection .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.aboutSection h2 {
+  font-family: var(--Pacifico);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 120%;
+  color: #2e2624;
+}
+.aboutSection p {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #5b4c48;
+  margin-top: 40px;
+}
+/* stepsSection */
+.stepsSection {
+  background-image: url(../imgs/stepsBg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 60px 0 260px 0;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  margin-top: -100px;
+}
+.stepsSection .container {
+  display: grid;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+}
+.stepsSection .stepsInfo h2 {
+  font-family: var(--Pacifico);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 120%;
+  color: #ffffff;
+  text-align: center;
+}
+.stepsSection .card {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+}
+.stepsSection .box .image {
+  width: 250px;
+  height: 250px;
+  background-color: #65463e;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.stepsSection .box p {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #ffffff;
+  margin-top: 40px;
+}
+.stepsSection .box .image .icon {
+  position: absolute;
+  top: -25px;
+  left: -20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 15px solid #492d26;
+  width: 100px;
+  height: 100px;
+  background-color: #ddb66f;
+  border-radius: 50%;
+  font-family: var(--Poppins);
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  color: #492d26;
+}
+.stepsSection .box:nth-child(2) {
+  display: flex;
+  gap: 40px;
+  margin-bottom: -100px;
+  flex-direction: column-reverse;
+}
+/* testimonalSection */
+.testimonalSection {
+  background-color: #fff;
+  padding: 60px 0 160px 0;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  margin-top: -100px;
+}
+.testimonalSection .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.testimonalSection .text h2 {
+  font-family: var(--Pacifico);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 120%;
+  color: #2e2624;
+  width: 80%;
+  margin-bottom: 60px;
+}
+.testimonalSection .text span {
+  font-family: var(--Poppins);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #5b4c48;
+}
+footer {
+  background-image: url(../imgs/footerbg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 60px 0;
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+}
+footer .container {
+  display: grid;
+  gap: 50px;
+}
+footer .row {
+  display: flex;
+  justify-content: space-between;
+}
+footer .rowInfo h2 {
+  font-family: var(--Pacifico);
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 120%;
+  color: #ffffff;
+  margin-top: 20px;
+}
+footer form {
+  display: grid;
+  gap: 20px;
+}
+footer form input {
+    width: 350px;
+  font-family: var(--Poppins);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #847571;
+  padding: 10px 20px;
+  border-radius: 64px;
+  border: 2px solid #847571;
+  background-color: #2b1712;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+footer form input:focus {
+  outline: none;
+}
+footer form input:hover {
+  background-color: #ddb66f;
+  border: 2px solid #ddb66f;
+
+  color: #000000;
+}
+footer form button {
+    width: 350px;
+  font-family: var(--Poppins);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #847571;
+  padding: 13px 20px;
+  border-radius: 64px;
+  border: 2px solid #847571;
+  background-color: #2b1712;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+footer form button:hover {
+  background-color: #ddb66f;
+  border: 2px solid #ddb66f;
+  color: #000000;
+}
+footer form h5 {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #ffffff;
+}
+footer form h5 span {
+  color: #ddb66f;
+}
+footer .card {
+  display: grid;
+  justify-content: center;
+  text-align: center;
+  gap: 40px;
+}
+footer .card .icon {
+  display: flex;
+  gap: 30px;
+  margin: 0 auto;
+}
+footer .card .icon i {
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+footer .card h6 {
+  font-family: var(--Poppins);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 100%;
+  color: #847571;
+}
+footer .card .icon i:hover:nth-child(1) {
+  color: #0665ff;
+}
+footer .card .icon i:hover:nth-child(2) {
+  color: #ff026a;
+}
+footer .card .icon i:hover:nth-child(3) {
+  color: #1da1f2;
+}
